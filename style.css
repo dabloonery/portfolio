@@ -86,3 +86,12 @@ footer{background:var(--ink);color:var(--paper);padding:1.6rem 0;font:.8rem var(
 @media (max-width:860px){.badge{display:none}.two{grid-template-columns:1fr;gap:3rem}.portrait{position:static;max-width:380px;margin:0 auto 1rem}.hero{padding-top:2.5rem}section{padding:3.2rem 0}}
 @media (max-width:600px){.grid{grid-template-columns:1fr}.feature{grid-column:auto}.feature .shot{aspect-ratio:4/3}.nav .wrap{padding-block:.5rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Lightbox: thumbnails stay cropped, click opens the full image */
+.shot img{cursor:zoom-in}
+.lightbox{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1.5rem;background:rgba(23,17,14,.92)}
+.lightbox.open{display:grid}
+.lightbox img{max-width:94vw;max-height:88vh;width:auto;height:auto;background:var(--paper);border:var(--bw) solid var(--paper);box-shadow:var(--off-hover) var(--off-hover) 0 var(--red)}
+.lightbox button{position:absolute;top:1rem;right:1rem;font:700 .85rem var(--mono);text-transform:uppercase;letter-spacing:.1em;background:var(--sun);color:var(--ink);border:var(--bw) solid var(--ink);box-shadow:var(--off) var(--off) 0 var(--red);padding:.5rem .8rem;cursor:pointer}
+.lightbox p{position:absolute;bottom:.8rem;left:0;right:0;margin:0;text-align:center;font:700 .8rem var(--mono);color:var(--paper)}
